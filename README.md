@@ -1,4 +1,4 @@
-## Hi there 👋
+### Hi, I'm Lydia!
 
 <!--
 **lydia2363/lydia2363** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
