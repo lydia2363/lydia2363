@@ -14,9 +14,15 @@
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⢘⡃⠀⠀⠀⠀⠀⠘⡃⠀⠀⠀⠀⠀
 ```
 😄 Pronouns: she/her
+
+
 👩🏽‍🏫 Studying Computer Science at Colorado State University, Fort Collins
+
 👩🏽‍💻 Currently learning R, java, linear algebra, software development
+
 🧘‍♀️I’m looking to collaborate on data science and data analytics projects
+
+
 🤸🏽‍♀️Fun fact: Outside of my coursework, I like to spend time with friends, family, journal and hike!
 
 <!--GitHub status from https://github.com/anuraghazra/github-readme-stats --->
